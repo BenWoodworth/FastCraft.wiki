@@ -45,3 +45,14 @@ results:
   all planks named Zombie: ['minecraft:planks', ANY, '{display:{Name:"Zombie"}}']
   all planks without data: ['minecraft:planks', ANY, '{}']
 ```
+
+## All Recipes that Have Specific Ingredients
+Disable all recipes that are crafted with certain ingredients:
+1. Follow the same [steps for `results`](https://github.com/BenWoodworth/FastCraft/wiki/Blacklisting-Recipes/_edit#all-recipes-that-craft-a-specific-item), except in the `ingredients` section.
+```
+ingredients:
+  all planks: ['minecraft:planks']
+  oak plank: ['minecraft:planks', 0]
+  all planks named Zombie: ['minecraft:planks', ANY, '{display:{Name:"Zombie"}}']
+  all planks without data: ['minecraft:planks', ANY, '{}']
+```
