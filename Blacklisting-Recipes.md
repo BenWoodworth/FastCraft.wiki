@@ -1,5 +1,5 @@
 # Blacklisting recipes
-Stop certain recipes from appearing in the FastCraft interface using the `blacklist.yml` config file. Alternatively.
+Stop certain recipes from appearing in the FastCraft interface using the `blacklist.yml` config file.
 
 ## Specific recipes
 ### Disable specific recipes in the FastCraft using the recipe's hash:
