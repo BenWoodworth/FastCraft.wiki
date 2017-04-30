@@ -12,6 +12,6 @@ Disable specific recipes in the FastCraft using the recipe's hash:
 
 Example:
 ```
-  hashes:
-    bread: LH8FGFI
+hashes:
+  bread: LH8FGFI
 ```
