@@ -17,8 +17,6 @@ Disable specific recipes in the FastCraft using the recipe's hash:
 4. Add the hash the `hashes` section in the form `<name>: <hash>`.
    * Replace `<name>` with text, maybe the recipe name. It's for your own reference.
    * Replace `<hash>` with the hash code from step 3.
-
-Example:
 ```
 hashes:
   bread: LH8FGFI
@@ -40,8 +38,6 @@ Disable all recipes that craft a certain item:
    * Replace `<variant>` with the variant ID, or `ANY`, from step 2.
    * Replace `<data tag>` with the data tag from step 3.
    * The `<variant>` and `<data tag>` are optional.
-
-Examples:
 ```
 results:
   all planks: ['minecraft:planks']
