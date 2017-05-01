@@ -8,7 +8,6 @@ Example:
 use-as-whitelist: true
 ```
 
-
 ## Specific Recipes
 Disable specific recipes in the FastCraft using the recipe's hash:
 1. Have the unwanted recipe show up in the FastCraft interface.
@@ -32,7 +31,7 @@ Disable all recipes that craft a certain item:
    * Use `ANY` instead of a number to disable all variants
 3. Determine what data tags the item has.
    * Written the same way as data tags in the `/give` command. ([See here](http://minecraft.gamepedia.com/Commands#Data_tags))
-4. Add to the `results` section in the form `<name>: [<id>, <variant>, <data tag>]`
+4. Add to the `results` section in the form `<name>: ['<id>', <variant>, '<data tag>']`
    * Replace `<name>` with text, maybe the item name. It's for your own reference.
    * Replace `<id>` with the item's ID from step 1.
    * Replace `<variant>` with the variant ID, or `ANY`, from step 2.
