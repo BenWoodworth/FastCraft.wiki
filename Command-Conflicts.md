@@ -20,5 +20,5 @@ aliases:
 
 The plugin name can be found in the server console where the plugins load. For instance, the plugin name for FastCraft+ is FastCraftPlus:
 ```
-[12:52:00 INFO]: [FastCraft+] Enabling FastCraftPlus v0.21.1
+[12:52:00 INFO]: [FastCraft] Enabling FastCraft v0.21.1
 ```
