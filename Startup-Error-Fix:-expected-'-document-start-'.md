@@ -32,4 +32,4 @@
 - Rename FastCraft plugin file from `.jar` to `.zip`.
 - Open it, and edit the `plugin.yml` file.
 - Remove the lines before `language: EN`, shown with an arrow (`-->`) above.
-- Save, then rename the plugin file back to `.zip`.
+- Save, then rename the plugin file back to `.jar`.
