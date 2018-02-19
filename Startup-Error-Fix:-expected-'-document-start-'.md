@@ -28,7 +28,7 @@
      ...
 ```
 
-Steps to fix:
+## Steps to fix
 - Rename FastCraft plugin file from `.jar` to `.zip`.
 - Open it, and edit the `plugin.yml` file.
 - Remove the lines before `language: EN`, shown with an arrow (`-->`) above.
