@@ -1,4 +1,4 @@
-## Error
+## Console Error
 ```
 [Server thread/INFO]: [FastCraft] Enabling FastCraft v2.0.2
 [Server thread/WARN]: org.bukkit.configuration.InvalidConfigurationException: expected '<document start>', but found BlockMappingStart
@@ -7,7 +7,7 @@
     ^
 ```
 
-## plugin.yml
+## Config: plugin.yml
 ```
      # Plugin configuration for FastCraft
 
@@ -28,7 +28,7 @@
      ...
 ```
 
-## Steps to fix
+## Steps to Fix
 - Rename FastCraft plugin file from `.jar` to `.zip`.
 - Open it, and edit the `plugin.yml` file.
 - Remove the lines before `language: EN`, shown with an arrow (`-->`) above.
