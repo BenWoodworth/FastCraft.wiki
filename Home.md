@@ -1,1 +1,1 @@
-Welcome to the FastCraftPlus wiki!
+Welcome to the FastCraft wiki!
