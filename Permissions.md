@@ -18,7 +18,7 @@ FastCraft:
   <tr>
     <td>false</td>
     <td>fastcraft.use</td>
-    <td>Permission to use FastCraft+ for crafting</td>
+    <td>Permission to use FastCraft for crafting</td>
   </tr>
   <tr>
     <td>false</td>
