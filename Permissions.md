@@ -1,7 +1,7 @@
 # Sample _permissions.yml_
 ```
-FastCraft+:
-    description: Lets all players use and toggle FastCraft+
+FastCraft:
+    description: Lets all players use and toggle FastCraft
     default: true
     children:
         fastcraft.use: true
