@@ -22,10 +22,10 @@ git checkout tags/<VERSION>
 
 #### Build
 
-| OS            | Command             |
-|---------------|---------------------|
-| Linux / macOS | `./gradlew build`   |
-| Windows       | `gradlew.bat build` |
+| OS            | Command                   |
+|---------------|---------------------------|
+| Linux / macOS | `./gradlew clean build`   |
+| Windows       | `gradlew.bat clean build` |
 
 #### Output
 The newly built plugin jar will be in the `build/libs/` folder.
