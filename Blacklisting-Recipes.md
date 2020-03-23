@@ -1,4 +1,4 @@
-# Blacklisting Recipes
+# Blacklisting Recipes (FastCraft v2)
 Stop certain recipes from appearing in the FastCraft interface using the `blacklist.yml` config file. This file has no affect on recipes in the usual crafting table.
 
 ## Use as a Whitelist
