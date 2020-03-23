@@ -1,14 +1,19 @@
-# Sample _permissions.yml_
-```
-FastCraft:
-    description: Lets all players use and toggle FastCraft
-    default: true
-    children:
-        fastcraft.use: true
-        fastcraft.command.toggle: true 
-```
+# Available Permissions (FastCraft v3)
+<table width=100%>
+  <tr>
+    <th>Default</th>
+    <th width=290px>Permission</th>
+    <th>Use</th>
+  </tr>
+  <tr>
+    <td>false</td>
+    <td>fastcraft.use</td>
+    <td>Permission to use FastCraft for crafting</td>
+  </tr>
+</table>
 
-# Available Permissions
+
+# Available Permissions (FastCraft v2)
 <table width=100%>
   <tr>
     <th>Default</th>
