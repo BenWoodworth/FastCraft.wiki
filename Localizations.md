@@ -13,11 +13,13 @@ To edit FastCraft text:
 ![item names](https://user-images.githubusercontent.com/1829157/79144758-7ed57300-7d8d-11ea-9ebd-a47815bf85c0.png)
 
 Currently, [item names only show up in English](https://github.com/BenWoodworth/FastCraft/issues/160). This will be fixed in a later release, but for now, here is a workaround for Minecraft 1.13+:
-1. Go to https://github.com/InventivetalentDev/minecraft-assets/tree/VERSION/assets/minecraft/lang
-   - replace VERSION with your server's Minecraft version
-2. Go to open the locale file you want, click Raw, and download it
-3. Rename the file to en_us.json (e.g. `zh_cn.json` -> `en_us.json`)
-4. Rename your server jar to .zip (e.g. `CraftBukkit.jar` -> `CraftBukkit.zip`)
+1. Download your locale file
+   - Go to https://github.com/InventivetalentDev/minecraft-assets/branches/all
+   - Search for your server's Minecraft version and click on it
+   - Go to `minecraft/assets/lang/`
+   - Go to open the locale file you want, click Raw, and download it
+2. Rename the file to en_us.json (e.g. `zh_cn.json` -> `en_us.json`)
+3. Rename your server jar to .zip (e.g. `CraftBukkit.jar` -> `CraftBukkit.zip`)
 5. Open the server zip and go to `assets/minecraft/lang/`
 6. Replace the `en_us.json` file in the zip with the one you downloaded
 7. Rename the server zip back to .jar (e.g. `CraftBukkit.zip` -> `CraftBukkit.jar`)
