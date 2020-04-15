@@ -8,3 +8,15 @@ To edit FastCraft text:
 1. Rename FastCraft.jar to FastCraft.zip
 2. Open FastCraft.zip, and edit the files in lang/ as desired
 3. Rename FastCraft.zip back to FastCraft.jar
+
+# Change Item Name Language
+![item names](https://user-images.githubusercontent.com/1829157/79144758-7ed57300-7d8d-11ea-9ebd-a47815bf85c0.png)
+
+Currently, [item names only show up in English](https://github.com/BenWoodworth/FastCraft/issues/160). This will be fixed in a later release, but for now, here is a workaround for Minecraft 1.13+:
+1. Go to https://mcasset.cloud/ and choose your Minecraft version
+2. Go to `assets/minecraft/lang/` and download the locale you want
+3. Rename the file to en_us.json (e.g. `es_es.json` -> `en_us.json`)
+4. Rename your server jar to .zip (e.g. `CraftBukkit.jar` -> `CraftBukkit.zip`)
+5. Open the server zip and go to `assets/minecraft/lang/`
+6. Replace the `en_us.json` file in the zip with the one you downloaded
+7. Rename the server zip back to .jar (e.g. `CraftBukkit.zip` -> `CraftBukkit.jar`)
