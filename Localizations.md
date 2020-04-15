@@ -9,7 +9,9 @@ To edit FastCraft text:
 2. Open FastCraft.zip, and edit the files in lang/ as desired
 3. Rename FastCraft.zip back to FastCraft.jar
 
-# Change item name language
+# Change Item Name Language
+![item names](https://user-images.githubusercontent.com/1829157/79144758-7ed57300-7d8d-11ea-9ebd-a47815bf85c0.png)
+
 Currently, [item names only show up in English](https://github.com/BenWoodworth/FastCraft/issues/160). This will be fixed in a later release, but for now, here is a workaround for Minecraft 1.13+:
 1. Go to https://mcasset.cloud/ and choose your Minecraft version
 2. Go to `assets/minecraft/lang/` and download the locale you want
