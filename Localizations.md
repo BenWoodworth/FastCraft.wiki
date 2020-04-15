@@ -16,7 +16,7 @@ Currently, [item names only show up in English](https://github.com/BenWoodworth/
 1. Download your locale file
    - Go to https://github.com/InventivetalentDev/minecraft-assets/branches/all
    - Search for your server's Minecraft version and click on it
-   - Go to `minecraft/assets/lang/`
+   - Go to `assets/minecraft/lang/`
    - Go to open the locale file you want, click Raw, and download it
 2. Rename the file to en_us.json (e.g. `zh_cn.json` -> `en_us.json`)
 3. Rename your server jar to .zip (e.g. `CraftBukkit.jar` -> `CraftBukkit.zip`)
