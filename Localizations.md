@@ -18,5 +18,5 @@ Currently, [item names only show up in English](https://github.com/BenWoodworth/
    - Search for your server's Minecraft version and click on it
    - Go to `assets/minecraft/lang/`
    - Go to open the locale file you want, click Raw, and download it
-2. Move the file to plugins/FastCraft/`minecraft-lang-override-<minecraft version>.json`
+2. Move the file to `plugins/FastCraft/minecraft-lang-override-<minecraft version>.json`
    - e.g. `plugins/FastCraft/minecraft-lang-override-1.15.2.json`
