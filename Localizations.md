@@ -23,6 +23,6 @@ Currently, [item names only show up in English](https://github.com/BenWoodworth/
 
 You should now see a message like this when the server starts up:
 ```
-[14:04:02] [Server thread/INFO]: [FastCraft] Enabling FastCraft v3.1.1
+[FastCraft] Enabling FastCraft v3.1.1
 [FastCraft] Using minecraft-lang-override-1.15.2.json for Minecraft localizations
 ```
