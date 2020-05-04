@@ -9,8 +9,6 @@
 - [[Permissions]]
 - [[Localization]]
 
-***
-
 **Usage**
 - [[Crafting Interface]]
 - [[Commands]]
