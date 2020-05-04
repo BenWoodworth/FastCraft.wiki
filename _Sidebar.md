@@ -13,10 +13,11 @@
 - [[Commands]]
 
 **Development**
-- <a href="https://github.com/BenWoodworth/FastCraft/milestones" target="_blank">Roadmap</a>
+- [Roadmap](https://github.com/BenWoodworth/FastCraft/milestones)
 - [[Building FastCraft]]
 
-**Links**
-- <a href="https://www.spigotmc.org/resources/fastcraft.20544/" target="_blank">Spigot Resource</a>
-- <a href="https://www.youtube.com/watch?v=WyMUTOONLMM" target="_blank">Video Review</a>
-- <a href="https://www.paypal.me/benwoodworth" target="_blank">Donate</a>
+**External Links**
+- [Plugin Stats](https://bstats.org/plugin/bukkit/FastCraft)
+- [Spigot Resource](https://www.spigotmc.org/resources/fastcraft.20544/)
+- [Video Review](https://www.youtube.com/watch?v=WyMUTOONLMM)
+- [Donate](https://www.paypal.me/benwoodworth)
