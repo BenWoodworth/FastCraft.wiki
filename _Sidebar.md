@@ -1,4 +1,4 @@
-![FastCraft](https://github.com/BenWoodworth/FastCraft/raw/master/assets/interface.png)
+![FastCraft](https://github.com/BenWoodworth/FastCraft/raw/master/assets/logo.svg)
 
 # FastCraft Wiki
 
