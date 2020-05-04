@@ -14,9 +14,9 @@
 - [[Commands]]
 
 **Development**
-- [Roadmap](https://github.com/BenWoodworth/FastCraft/milestones)
 - [[Build FastCraft]]
 - [[Contribute Translations]]
+- [Roadmap](https://github.com/BenWoodworth/FastCraft/milestones)
 
 **External Links**
 - [Plugin Stats](https://bstats.org/plugin/bukkit/FastCraft)
