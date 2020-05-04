@@ -8,7 +8,7 @@
 - [[Permissions]]
 - [[Localization]]
   - [Item Names](https://github.com/BenWoodworth/FastCraft/wiki/Localization#localize-item-names)
-  - [Customize Text](https://github.com/BenWoodworth/FastCraft/wiki/Localization#customizing-fastcraft-text)
+  - [Custom Text](https://github.com/BenWoodworth/FastCraft/wiki/Localization#custom-text)
   - [Contributing](https://github.com/BenWoodworth/FastCraft/wiki/Localization#contributing-translations)
 
 **Usage**
