@@ -1,4 +1,4 @@
-# FastCraft
+# FastCraft Wiki
 FastCraft is a Minecraft server plugin that changes the
 way players craft their items.
 With FastCraft, players can craft items faster than ever!
