@@ -1,4 +1,4 @@
-## Plugin Requirements
+## Requirements
 - Java 8+
 - Bukkit 1.7 - 1.15 (the latest available build)
 
