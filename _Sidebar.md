@@ -4,3 +4,6 @@
 - Config (Coming in v3.2)
 - [Permissions](./Permissions)
 - [Localization](./Localization)
+
+### Usage
+- [Commands](./Commands)
