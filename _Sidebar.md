@@ -9,6 +9,7 @@
 - [[Localization]]
 
 **Usage**
+- [[Interface]]
 - [[Commands]]
 
 **Development**
