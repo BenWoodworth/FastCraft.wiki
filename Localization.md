@@ -1,4 +1,4 @@
-# Localize Item Names
+## Localize Item Names
 ![item names](https://user-images.githubusercontent.com/1829157/79144758-7ed57300-7d8d-11ea-9ebd-a47815bf85c0.png)
 
 Currently, [item names only show up in English](https://github.com/BenWoodworth/FastCraft/issues/160). This will be fixed in a later release, but for now, here is a workaround for Minecraft 1.13+:
@@ -16,7 +16,7 @@ You should now see a message like this when the server starts up:
 [FastCraft] Using minecraft-lang-override-1.15.2.json for Minecraft localizations
 ```
 
-# Customizing FastCraft Text
+## Customizing FastCraft Text
 Configuring FastCraft text is currently not supported, but will be [coming in the future](https://github.com/BenWoodworth/FastCraft/milestones). As a workaround, the language files in FastCraft.jar can be edited pretty easily. In FastCraft.jar there's a lang/ folder, and the language files in there can be edited.
 
 To edit FastCraft text:
