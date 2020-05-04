@@ -3,7 +3,7 @@
 # FastCraft
 
 **Getting Started**
-- [[Config]]
+- [[Configuration]]
 - [[Permissions]]
 - [[Localization]]
 
