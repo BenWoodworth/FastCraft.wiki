@@ -18,4 +18,5 @@
 
 **Links**
 - <a href="https://www.spigotmc.org/resources/fastcraft.20544/" target="_blank">Spigot Resource</a>
+- <a href="https://www.youtube.com/watch?v=WyMUTOONLMM" target="_blank">Video Review</a>
 - <a href="https://www.paypal.me/benwoodworth" target="_blank">Donate</a>
