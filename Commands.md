@@ -25,3 +25,6 @@ Open crafting for a player
 
 Permission:
 - `fastcraft.admin.command.craft`
+
+## /fc
+An alias for `/fastcraft`
