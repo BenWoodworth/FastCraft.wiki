@@ -8,6 +8,9 @@
 - [[Configuration]]
 - [[Permissions]]
 - [[Localization]]
+  - [Item Names](https://github.com/BenWoodworth/FastCraft/wiki/Localization#localize-item-names)
+  - [Customize Text](https://github.com/BenWoodworth/FastCraft/wiki/Localization#customizing-fastcraft-text)
+  - [Contributing](https://github.com/BenWoodworth/FastCraft/wiki/Localization#contributing-translations)
 
 **Usage**
 - [[Crafting Interface]]
@@ -16,7 +19,6 @@
 **Development**
 - [[Build FastCraft]]
 - [Roadmap](https://github.com/BenWoodworth/FastCraft/milestones)
-- [[Contribute Translations]]
 
 **External Links**
 - [Plugin Stats](https://bstats.org/plugin/bukkit/FastCraft)
