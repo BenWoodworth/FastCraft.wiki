@@ -21,7 +21,7 @@ Permissions:
 - `fastcraft.command.craft.grid`
 
 ## /fastcraft craft (fastcraft|grid|default) &lt;player&gt;
-Open crafting for a player
+Open a crafting interface for a player
 
 Permission:
 - `fastcraft.admin.command.craft`
