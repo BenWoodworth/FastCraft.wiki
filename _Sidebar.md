@@ -10,7 +10,7 @@
 - [[Localization]]
 
 **Usage**
-- [[Interface]]
+- [[Crafting Interface]]
 - [[Commands]]
 
 **Development**
