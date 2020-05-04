@@ -15,3 +15,7 @@
 **Development**
 - <a href="https://github.com/BenWoodworth/FastCraft/milestones" target="_blank">Roadmap</a>
 - [[Building FastCraft]]
+
+**Links**
+- <a href="https://www.spigotmc.org/resources/fastcraft.20544/" target="_blank">Spigot Resource</a>
+- <a href="https://www.paypal.me/benwoodworth" target="_blank">Donate</a>
