@@ -3,7 +3,6 @@
 # FastCraft Wiki
 
 **Getting Started**
-- [Download](https://github.com/BenWoodworth/FastCraft/releases)
 - [[Installation]]
 - [[Configuration]]
 - [[Permissions]]
