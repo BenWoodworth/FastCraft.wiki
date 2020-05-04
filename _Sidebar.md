@@ -15,7 +15,8 @@
 
 **Development**
 - [Roadmap](https://github.com/BenWoodworth/FastCraft/milestones)
-- [[Building FastCraft]]
+- [[Build FastCraft]]
+- [[Contribute Localizations]]
 
 **External Links**
 - [Plugin Stats](https://bstats.org/plugin/bukkit/FastCraft)
