@@ -3,9 +3,12 @@
 # FastCraft
 
 **Getting Started**
-- Config (Coming in v3.2)
-- [Permissions](./Permissions)
-- [Localization](./Localization)
+- [[Config]]
+- [[Permissions]]
+- [[Localization]]
 
 **Usage**
-- [Commands](./Commands)
+- [[Commands]]
+
+**Development**
+- [[Building FastCraft]]
