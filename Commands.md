@@ -1,3 +1,6 @@
+## /fc
+An alias for `/fastcraft`
+
 ## /fastcraft set enabled (true|false)
 Enable/disable FastCraft for crafting
 
@@ -26,5 +29,8 @@ Open a crafting interface for a player
 Permission:
 - `fastcraft.admin.command.craft`
 
-## /fc
-An alias for `/fastcraft`
+## /fastcraft reload
+Reload the FastCraft configuration
+
+Permission:
+- `fastcraft.admin.command.reload`
