@@ -6,3 +6,4 @@
 | fastcraft.command.craft.fastcraft   | `/fastcraft craft fastcraft`        |
 | fastcraft.admin.command.set.enabled | `/fastcraft set enabled * <player>` |
 | fastcraft.admin.command.craft       | `/fastcraft craft * <player>`       |
+| fastcraft.admin.command.reload      | `/fastcraft reload`                 |
