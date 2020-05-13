@@ -12,7 +12,7 @@
   - [Contributing](https://github.com/BenWoodworth/FastCraft/wiki/Localization#contributing-translations)
 
 **Usage**
-- [[Crafting Interface]]
+- [[FastCraft Interface]]
 - [[Commands]]
 
 **Development**
