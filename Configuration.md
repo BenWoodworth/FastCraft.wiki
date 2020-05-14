@@ -21,8 +21,10 @@
 ## Value Types
 - `Int`: An integer.
 - `Boolean`: Either `true` or `false`.
-- `Expr`: Text to match, with `*` as a wildcard.
+- `Expr`: An expression to match text.
   - An expression that starts and ends with `/` will be treated as a regular expression.
+  - All other expressions treat `*` as a wildcard.
+    - `*` matches 0 or more of any character
   - Example values:
     - `iron_sword`: Only matches "iron_sword".
     - `*gold*`: Matches anything containing "gold".
