@@ -19,14 +19,14 @@
     - `item` (`Item`)
 
 ## Value Types
-- Int: An integer.
-- Boolean: Either `true` or `false`.
-- Expr: Text, with `*` as a wildcard.
+- `Int`: An integer.
+- `Boolean`: Either `true` or `false`.
+- `Expr`: Text, with `*` as a wildcard.
   - Example values:
     - `iron_sword`: Only matches "iron_sword".
     - `*gold*`: Matches anything containing "gold".
     - `minecraft:*stained_glass_pane': Matches all stained glass IDs.
-- Item: An item ID, with an optional data tag.
+- `Item`: An item ID, with an optional data tag.
   - Can be a Minecraft item ID, or a Bukkit [`Material`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name.
   - Same format as the id/tag in the `/give` command.
   - Example values:
