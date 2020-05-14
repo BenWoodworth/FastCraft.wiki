@@ -19,7 +19,7 @@ https://github.com/BenWoodworth/FastCraft/issues/162
       - `item` (`Item`)
       - `row` (`Int`): The row the button appears in. The topmost row is `0`. 
       - `column` (`Int`): The column the button appears in. The leftmost column is `0`.
-  - `background`:
+  - `background`: An item shown in all of FastCraft's unused item slots.
     - `enable` (`Boolean`)
     - `item` (`Item`)
 
