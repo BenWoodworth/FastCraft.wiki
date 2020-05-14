@@ -27,9 +27,9 @@
     - `*` matches 0 or more of any character
   - Example values:
     - `iron_sword`: Only matches "iron_sword".
-    - `*gold*`: Matches anything containing "gold".
+    - `*gold*`: Matches any text containing "gold".
     - `minecraft:*stained_glass_pane`: Matches all stained glass IDs.
-    - `/^minecraft:diamond_(boots|helmet)$/`: Matches diamond boots and helmet IDs.
+    - `/^.*:diamond_(boots|helmet)$/`: Matches diamond boots and helmet IDs.
 - `Item`: An item ID, with an optional data tag.
   - Can be a Minecraft item ID, or a Bukkit [`Material`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name.
   - Same format as the id/tag used in the `/give` command.
