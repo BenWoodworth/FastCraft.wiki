@@ -5,12 +5,12 @@
 **Getting Started**
 - [[Installation]]
 - [[Configuration]]
-  - [Resource Pack](https://github.com/BenWoodworth/FastCraft/wiki/Configuration#resource-pack)
 - [[Permissions]]
 - [[Localization]]
   - [Item Names](https://github.com/BenWoodworth/FastCraft/wiki/Localization#localize-item-names)
   - [Custom Text](https://github.com/BenWoodworth/FastCraft/wiki/Localization#custom-text)
   - [Contributing](https://github.com/BenWoodworth/FastCraft/wiki/Localization#contributing-translations)
+- [[Resource Pack]]
 
 **Usage**
 - [[FastCraft Interface]]
