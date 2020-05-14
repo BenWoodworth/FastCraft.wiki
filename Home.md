@@ -8,5 +8,5 @@ To craft an item, all they have to do is click on an item in
 the GUI, and the item will be crafted automatically!
 
 <p align="center">
-    <img src="https://github.com/BenWoodworth/FastCraft/blob/master/assets/interface.png?raw=true" alt="FastCraft GUI" />
+    <img src="https://github.com/BenWoodworth/FastCraft/raw/master/assets/fastcraft-ui.png" alt="FastCraft GUI" />
 </p>
