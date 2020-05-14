@@ -7,6 +7,8 @@ This resource pack re-textures `light_gray_stained_glass_pane`s (with custom dat
 # Setting up the resource pack
 The resource pack files can be found [here](https://github.com/BenWoodworth/FastCraft/tree/master/assets/resource-pack).
 
+
+
 ### Minecraft 1.14+
 
 ### Minecraft 1.13 and older
