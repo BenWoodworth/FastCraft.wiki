@@ -5,6 +5,7 @@
 **Getting Started**
 - [[Installation]]
 - [[Configuration]]
+  - [Resource Pack](https://github.com/BenWoodworth/FastCraft/wiki/Configuration#resource-pack)
 - [[Permissions]]
 - [[Localization]]
   - [Item Names](https://github.com/BenWoodworth/FastCraft/wiki/Localization#localize-item-names)
