@@ -21,7 +21,7 @@
 ## Value Types
 - `Int`: An integer.
 - `Boolean`: Either `true` or `false`.
-- `Expr`: Text, with `*` as a wildcard.
+- `Expr`: Text to match, with `*` as a wildcard.
   - Example values:
     - `iron_sword`: Only matches "iron_sword".
     - `*gold*`: Matches anything containing "gold".
