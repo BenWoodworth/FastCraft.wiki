@@ -1,3 +1,5 @@
+Note: This page is a work in progress.
+
 Using a resource pack, an un-obtainable item can be re-textured the FastCraft UI can be configured to look like this:
 
 ![Custom UI](https://github.com/BenWoodworth/FastCraft/raw/master/assets/fastcraft-ui.png)
