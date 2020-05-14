@@ -12,11 +12,11 @@ Find
 
 ### Configuring FastCraft (Minecraft 1.14+)
 To make FastCraft work with this resource pack, change these settings in the plugin configuration:
-- `layout`.`background`:
+- `layout.background`:
   - `enable`: `true`
   - `item`: `light_gray_stained_glass_pane{CustomModelData:0,display:{Name:"\"\""}}`
 
 ### Configuring FastCraft (Minecraft pre-1.14)
-- `layout`.`background`:
+- `layout.background`:
   - `enable`: `true`
   - `item`: `diamond_hoe{Unbreakable:1,Damage:1,display:{Name:"\"\""},HideFlags:63}`
