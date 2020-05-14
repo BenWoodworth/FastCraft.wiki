@@ -22,7 +22,7 @@
 - `Int`: An integer.
 - `Boolean`: Either `true` or `false`.
 - `Expr`: An expression to match text.
-  - An expression that starts and ends with `/` will be treated as a regular expression.
+  - An expression surrounded by `/` will be treated as a regular expression.
   - All other expressions treat `*` as a wildcard.
     - `*` matches 0 or more of any character
   - Example values:
