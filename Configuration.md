@@ -28,7 +28,7 @@
     - `minecraft:*stained_glass_pane': Matches all stained glass IDs.
 - `Item`: An item ID, with an optional data tag.
   - Can be a Minecraft item ID, or a Bukkit [`Material`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name.
-  - Same format as the id/tag in the `/give` command.
+  - Same format as the id/tag used in the `/give` command.
   - Example values:
     - `crafting_table`
     - `minecraft:anvil`
