@@ -1,8 +1,3 @@
-A configuration has not yet been implemented. One will be added in a future release.
-
-An issue for adding a configuration can be found here:
-https://github.com/BenWoodworth/FastCraft/issues/162
-
 ## Configuration Options
 - `disable-recipes`: Recipes to hide in FastCraft.
   - `recipe-ids` (`Expr` List): Recipe IDs to disable.
