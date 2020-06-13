@@ -16,7 +16,7 @@
       - `column` (`Int`): The column the button appears in. The leftmost column is `0`.
   - `background`: An item shown in all of FastCraft's unused item slots.
     - `enable` (`Boolean`)
-    - `item` (`Item`)
+    - `item` (`ItemStack`)
 
 ## Value Types
 - `Int`: An integer.
@@ -31,6 +31,8 @@
     - `minecraft:*stained_glass_pane`: Matches all stained glass IDs.
     - `/^.*:diamond_(boots|helmet)$/`: Matches diamond boots and helmet IDs.
 - `Item`: An item ID, with an optional data tag.
+  - Can be a Minecraft item ID, or a Bukkit [`Material`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name.
+- `ItemStack`: An item ID, with an optional data tag.
   - Can be a Minecraft item ID, or a Bukkit [`Material`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name.
   - Same format as the id/tag used in the `/give` command.
   - Example values:
