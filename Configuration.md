@@ -1,8 +1,8 @@
 ## Configuration Options
 - `disable-recipes`: Recipes to hide in FastCraft.
   - `recipe-ids` (`Expr` List): Recipe IDs to disable.
-- `recipe-calculations`: Options related to calculating craftable recipes.
-  - `max-tick-usage` (`Float` ≥ 0): How much of each server tick can be used. `1` for a full server tick.
+- `recipe-calculations`: Options related to finding craftable recipes.
+  - `max-tick-usage` (`Float` ≥ 0): How much of each server tick can be utilized. `1` for a full server tick.
 - `layout`: User interface customization.
   - `height` (`Int`): The inventory height. Can be in the range `1..6`.
   - `recipe-buttons`: The region containing craftable recipes. Buttons can be placed in this region.
