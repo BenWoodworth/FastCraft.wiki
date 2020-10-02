@@ -11,7 +11,7 @@
     - `width` (`Int`): The width of the region containing the recipes.
     - `height` (`Int`): The height of the region containing the recipes.
   - `buttons`
-    - `crafting-grid-button`, `craft-amount-button`, `refresh-button`, `page-button`:
+    - `crafting-grid`, `craft-amount`, `refresh`, `page`:
       - `enable` (`Boolean`)
       - `item` (`Item`)
       - `row` (`Int`): The row the button appears in. The topmost row is `0`. 
