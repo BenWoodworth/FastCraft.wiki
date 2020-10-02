@@ -16,6 +16,16 @@
       - `item` (`Item`)
       - `row` (`Int`): The row the button appears in. The topmost row is `0`. 
       - `column` (`Int`): The column the button appears in. The leftmost column is `0`.
+  - `custom-buttons`:
+    - `(custom button name)`:
+      - `enable` (`Boolean`)
+      - `item` (`Item`)
+      - `row` (`Int`): The row the button appears in. The topmost row is `0`. 
+      - `column` (`Int`): The column the button appears in. The leftmost column is `0`.
+      - `width` (`Int?`): The button width (default is `1`)
+      - `height` (`Int?`): The button height (default is `1`)
+      - `server-command` (`StringTemplate?`): The command the server will execute when clicked (`$player` for the player's username)
+      - `player-command` (`StringTemplate?`): The command the player will execute when clicked (`$player` for the player's username)
   - `background`: An item shown in all of FastCraft's unused item slots.
     - `enable` (`Boolean`)
     - `item` (`Item`)
@@ -40,3 +50,10 @@
     - `crafting_table`
     - `minecraft:anvil`
     - `IRON_SWORD{display:{Name:"\"I'm a sword!\""}}`
+- `StringTemplate`: Text with $ substitutions
+  - `$variable` and `${variable}` are replaced with the value of `variable`
+  - `$$` is replaced with `$`
+  - Example values: (`player` = `"Kepler"`)
+    - `"Hello, $player!"` -> `"Hello, Kepler!"`
+    - `"How many cloned ${player}s are there?"` -> `"How many cloned Keplers are there?"`
+    - `"$player has $$100.00 in the bank"` -> `"Kepler has $100 in the bank"`
