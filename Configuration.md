@@ -16,8 +16,8 @@
       - `item` (`Item`)
       - `row` (`Int`): The row the button appears in. The topmost row is `0`. 
       - `column` (`Int`): The column the button appears in. The leftmost column is `0`.
-  - `custom-buttons`:
-    - `<custom button name>`: Custom button with optional commands. Can be named anything.
+  - `items`: UI items, with optional command to run when clicked 
+    - `<item name>`: Name of item entry can be anything
       - `enable` (`Boolean`)
       - `item` (`Item`)
       - `row` (`Int`): The row the button appears in. The topmost row is `0`. 
