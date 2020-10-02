@@ -24,8 +24,8 @@
       - `column` (`Int`): The column the button appears in. The leftmost column is `0`.
       - `width` (`Int?`): The button width (default is `1`)
       - `height` (`Int?`): The button height (default is `1`)
-      - `server-command` (`StringTemplate?`): The command the server will execute when clicked (`$player` for the player's username)
-      - `player-command` (`StringTemplate?`): The command the player will execute when clicked (`$player` for the player's username)
+      - `server-command` (`StringTemplate?`): The server command to execute (`$player` for the player's username)
+      - `player-command` (`StringTemplate?`): The player command to execute (`$player` for the player's username)
   - `background`: An item shown in all of FastCraft's unused item slots.
     - `enable` (`Boolean`)
     - `item` (`Item`)
