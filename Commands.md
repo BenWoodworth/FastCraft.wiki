@@ -7,7 +7,7 @@ Enable/disable FastCraft for crafting
 Permission:
 - `fastcraft.command.set.enabled`
 
-## /fastcraft set enabled (true|false|toggle) &lt;player&gt;
+## /fastcraft set enabled (true|false|toggle) [&lt;player&gt;]
 Enable/disable FastCraft for a player
 
 Permission:
